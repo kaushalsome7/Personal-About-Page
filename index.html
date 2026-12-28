@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kaushal Some-All About Me</title>
+  <title>Kaushal Some | All About Me</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -262,7 +262,7 @@
 
         <div class="reveal delay-100 space-y-4">
           <p class="font-mono text-xs sm:text-sm uppercase tracking-[0.22em] text-orange-600 dark:text-orange-400">
-            Siliguri, Paschim Banga · Age 21
+            Age 21 · Siliguri, Paschim Banga
           </p>
           <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] text-stone-900 dark:text-white">
             Kaushal <span class="bg-gradient-to-r from-orange-600 via-amber-500 to-orange-400 bg-clip-text text-transparent">Some</span>
@@ -356,12 +356,9 @@ kaushal = <span class="syn-cls">Scholar</span>(
 )
 <span class="syn-fn">print</span>(kaushal.<span class="syn-fn">introduce</span>())</code></pre>
 
-              <div class="border-t border-orange-400/15 bg-black/35 px-5 sm:px-6 py-4 font-mono text-xs sm:text-[13px] leading-6">
+              <div id="python-output-box" class="hidden border-t border-orange-400/15 bg-black/35 px-4 sm:px-6 py-4 font-mono text-[11px] sm:text-[13px] leading-6">
                 <p class="text-orange-400/90 text-[11px] mb-1.5">$ python3 about.py</p>
-                <div id="python-stdout" class="text-emerald-200/95 whitespace-pre-line">Hi, I'm Kaushal Some (21) from Siliguri, Paschim Banga.
-BCA (2023-2026) → MCA (2026-2028) @ SIT Siliguri.
-Core Interests: Operating Systems, Computer Networking.
-Vision: Academic career &amp; research in OS</div>
+                <div id="python-stdout" class="text-emerald-200/95 whitespace-pre-line"></div>
               </div>
             </div>
           </div>
@@ -1011,12 +1008,17 @@ Vision: Academic career &amp; research in OS</div>
     typeLoop();
 
     // Interactive Python Run animation
+    const pyOutputBox = document.getElementById('python-output-box');
     const pyStdout = document.getElementById('python-stdout');
+    const runPyBtn = document.getElementById('run-python-btn');
     const pyText = `Hi, I'm Kaushal Some (21) from Siliguri, Paschim Banga.\nBCA (2023-2026) → MCA (2026-2028) @ SIT Siliguri.\nCore Interests: Operating Systems, Computer Networking.\nVision: Academic career & research in OS`;
     let pyInterval = null;
-    document.getElementById('run-python-btn').addEventListener('click', () => {
+    runPyBtn.addEventListener('click', () => {
       clearInterval(pyInterval);
+      pyOutputBox.classList.remove('hidden');
       pyStdout.textContent = '';
+      const label = runPyBtn.querySelector('span');
+      if (label) label.textContent = 'Re-run';
       let idx = 0;
       pyInterval = setInterval(() => {
         pyStdout.textContent = pyText.slice(0, ++idx);
