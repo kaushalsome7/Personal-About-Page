@@ -1,39 +1,31 @@
 # Personal About Page — Kaushal Some
 
-A modern, responsive, developer-themed personal portfolio and About page built as a single self-contained HTML file using **HTML5**, **Tailwind CSS**, and **Vanilla JavaScript**.
+A modern, responsive **Personal About Page** styled around different programming languages, data formats, and terminal workflows. Built as a self-contained web page using **HTML5**, **Tailwind CSS**, and **Vanilla JavaScript**.
 
-The page uses a warm **creamy light mode**, an **obsidian-espresso dark mode** toggle, and an **orange/amber** accent theme. Each section is styled around a different programming language, data format, or terminal workflow.
+It features a warm **creamy light mode**, an **obsidian-espresso dark mode** toggle, an **orange/amber** accent theme, and subtle ambient network animations.
 
 **Live Demo:** https://kaushalsome7.github.io/Personal-About-Page/
 
 ## Features
 
-- **CLI Hero:** Terminal-style introduction with a live typing animation, a `Run about.py` button, and a link to the Projects Portfolio.
-- **Centered Navbar:** Six navigation links for the page sections, including a direct link to the Projects Portfolio.
-- **About section (`about.py`):** An object-oriented `Scholar` class and profile snapshot, with an interactive console output.
-- **Academic journey (`AcademicJourney.java`):** Education history:
-  - **Master of Computer Applications (MCA)** — Siliguri Institute of Technology *(2026–2028, Pursuing)*
-  - **Bachelor of Computer Applications (BCA)** — Siliguri Institute of Technology *(2023–2026, Graduated)*
-- **OS & Networking (`os_lab.c`):** Research profile and an interactive CPU Scheduling Visualizer for FCFS, SJF, and Round Robin (`q = 2`).
-- **Skills (`stack.html`):** Toggleable Rendered / Code view of core skills and technologies.
-- **Contact (`connect.sh`):** Terminal-style contact card with one-click copy buttons for GitHub and LinkedIn.
+- **CLI Hero:** Terminal-style intro with live typing animation (`cat /proc/interest -> Software Development, OS & Networking`), highlighting a **Full-Stack Developer** with aspirations in Industry, Academia, and Research, plus a **Run about.py** button that scrolls directly to the live output.
+- **`about.py` (Python):** Object-oriented `Scholar` class (`role`, `focus`, `goal`) paired with a compact `neofetch --profile` snapshot. Clicking **Run about.py** or **Run** reveals the console, scrolls straight to it, and types out the output.
+- **`AcademicJourney.java` (Java):** Education log covering **BCA (2023–2026)** and **MCA (2026–2028)** at Siliguri Institute of Technology.
+- **`os_lab.c` (C / OS & Networking):** Research profile struct paired with an interactive **CPU Scheduling Visualizer** comparing **FCFS**, **SJF**, and **Round Robin (`q = 2`)** with animated Gantt charts and waiting/turnaround metrics.
+- **`stack.html` (HTML):** Toggleable **Rendered / Code** view of core skills and technologies.
+- **`connect.sh` (Bash):** Terminal-style contact card with one-click copy buttons for GitHub and LinkedIn.
+- **Navigation & Theme:** Centered 6-link desktop navbar (`about.py`, `Journey.java`, `os_lab.c`, `stack.html`, **Projects ↗**, `connect.sh`), mobile hamburger menu, and a creamy light / espresso dark mode toggle.
+- **Responsive & Accessible:** Mobile-friendly layout, keyboard Skip to content link, visible focus outlines, `aria-expanded` state for the mobile menu, and `prefers-reduced-motion` support.
+- **Dynamic Footer:** Copyright year updates automatically.
 
-## Accessibility & Responsiveness
+## Technical Skills
 
-- Mobile-first layout for phones, tablets, and desktops.
-- Horizontally scrollable code blocks and touch-friendly controls.
-- Keyboard Skip to content link and visible keyboard focus outlines.
-- `aria-expanded` state management for the mobile navigation menu.
-- Respects `prefers-reduced-motion` for background animations and scroll reveals.
-- Automatically updates the copyright year.
-
-## Technologies Used
-
-- **Frontend:** HTML5, Tailwind CSS, Vanilla JavaScript
-- **Programming languages represented:** C / C++, Python, Java, PHP
-- **Framework:** Laravel
-- **Databases:** SQL, MySQL, NoSQL
-- **Core CS topics:** Operating Systems, Computer Networking, Data Structures & Algorithms (DSA)
+| Category | Technologies & Topics |
+| --- | --- |
+| **Core CS & Systems** | Operating Systems, Computer Networking, Data Structures & Algorithms (DSA) |
+| **Languages** | C / C++, Python, JavaSE, JavaEE, PHP |
+| **Databases** | DBMS (SQL, MySQL & NoSQL) |
+| **Web Technologies** | Laravel Framework, HTML5, Tailwind CSS, JavaScript |
 
 ## Getting Started
 
@@ -50,20 +42,30 @@ No build step or package installation is required.
 
 2. Open `index.html` in any modern web browser.
 
-## Repository Structure
-
-```text
-Personal-About-Page/
-├── index.html   # Self-contained About page (HTML, Tailwind CDN, and inline JavaScript)
-└── README.md    # Project documentation
-```
-
 ## Deployment
 
-The project is hosted on **GitHub Pages**. Visit the [live demo](https://kaushalsome7.github.io/Personal-About-Page/) to view it.
+This page is hosted on **GitHub Pages**.
 
-To deploy your own copy, push the project to a GitHub repository and enable **Settings → Pages**, selecting **Deploy from a branch**, the `main` branch, and the `/ (root)` folder.
+To deploy your own copy:
 
-## Related Project
+1. Push the website files to the `main` branch of your GitHub repository.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select the `main` branch and `/ (root)` folder, then click **Save**.
 
-**Projects Portfolio:** https://kaushalsome7.github.io/Projects-Portfolio/
+Your site will be published at your GitHub Pages URL.
+
+## Other Projects
+
+- **Projects Portfolio:** [View Projects Portfolio](https://kaushalsome7.github.io/Projects-Portfolio/)
+- **Variable File Compressor:** [View Variable File Compressor](https://kaushalsome7.github.io/Variable-File-Compressor/)
+- **File Format Converter:** [View File Format Converter](https://kaushalsome7.github.io/File-Format-Converter/)
+
+## Connect
+
+- **GitHub:** [github.com/kaushalsome7](https://github.com/kaushalsome7)
+- **LinkedIn:** [linkedin.com/in/kaushalsome](https://www.linkedin.com/in/kaushalsome)
+
+## License
+
+This project is open source and free to use for learning and inspiration.
