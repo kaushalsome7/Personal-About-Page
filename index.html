@@ -266,7 +266,7 @@
 
         <div class="reveal delay-100 space-y-4">
           <p class="font-mono text-xs sm:text-sm uppercase tracking-[0.22em] text-orange-600 dark:text-orange-400">
-            Siliguri, Paschim Banga · Age 21
+            Age 21 · Siliguri, Paschim Banga
           </p>
           <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] text-stone-900 dark:text-white">
             Kaushal <span class="bg-gradient-to-r from-orange-600 via-amber-500 to-orange-400 bg-clip-text text-transparent">Some</span>
@@ -290,7 +290,7 @@
 
         <!-- Quick Actions -->
         <div class="reveal delay-200 flex flex-wrap items-center justify-center gap-3 pt-2">
-          <a href="#about" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-medium text-sm shadow-lg shadow-orange-600/25 hover:-translate-y-0.5 transition-all">
+          <a id="hero-run-btn" href="#about" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-orange-600 hover:bg-orange-500 text-white font-medium text-sm shadow-lg shadow-orange-600/25 hover:-translate-y-0.5 transition-all">
             <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
             <span>Run about.py</span>
           </a>
@@ -1080,9 +1080,11 @@ kaushal = <span class="syn-cls">Scholar</span>(
     const pyOutputBox = document.getElementById('python-output-box');
     const pyStdout = document.getElementById('python-stdout');
     const runPyBtn = document.getElementById('run-python-btn');
+    const heroRunBtn = document.getElementById('hero-run-btn');
     const pyText = `Hi, I'm Kaushal Some (21) from Siliguri, Paschim Banga.\nBCA (2023-2026) → MCA (2026-2028) @ SIT Siliguri.\nRole: Full-Stack Developer | Focus: Full-Stack Development, OS, Networking.\nVision: Development, Academia & Research`;
     let pyInterval = null;
-    runPyBtn.addEventListener('click', () => {
+
+    function executeAboutPy() {
       clearInterval(pyInterval);
       pyOutputBox.classList.remove('hidden');
       pyStdout.textContent = '';
@@ -1096,7 +1098,17 @@ kaushal = <span class="syn-cls">Scholar</span>(
           showToast('Executed about.py (exit 0)');
         }
       }, 14);
-    });
+    }
+
+    runPyBtn.addEventListener('click', executeAboutPy);
+    if (heroRunBtn) {
+      heroRunBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const aboutSec = document.getElementById('about');
+        if (aboutSec) aboutSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(executeAboutPy, 350);
+      });
+    }
 
     // Skills HTML Code / Rendered toggle
     const workBtns = document.querySelectorAll('.work-view-btn');
